@@ -426,7 +426,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 For questions, issues, or collaboration opportunities:
 
 - **GitHub Issues**: [Report a bug](https://github.com/om-mahesh/Efficient-FPGA-Based-Parallel-Phase-Unwrapping-Hardware-Architecture/issues)
-- **Email**: [Your email or project contact]
+- **Email**: omdaga6@gmail.com
 
 ---
 
