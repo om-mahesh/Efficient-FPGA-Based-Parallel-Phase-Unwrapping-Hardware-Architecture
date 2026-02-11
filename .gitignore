@@ -1,0 +1,81 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+dist/
+build/
+
+# Simulation outputs
+*.vvp
+*.vcd
+*.fst
+*.wdb
+sim_*
+!sim_*.v
+!sim_*.sv
+
+# Memory files (generated)
+*.mem
+!invlambda.mem  # Keep LUT file
+
+# Vivado
+vivado_project/.Xil/
+vivado_project/*.jou
+vivado_project/*.log
+vivado_project/*.str
+vivado_project/*.cache/
+vivado_project/*.hw/
+vivado_project/*.ip_user_files/
+vivado_project/*.runs/
+vivado_project/*.sim/
+vivado_project/vivado*.backup.*
+
+# OpenLane/ASIC
+asic_flow/runs/*/results/
+asic_flow/runs/*/reports/
+asic_flow/runs/*/logs/
+asic_flow/runs/*/tmp/
+asic_flow/venv/
+*.gds
+*.lef
+*.def
+*.sdc
+
+# Generated images/plots
+*.png
+!documentation/**/*.png  # Keep doc images if any
+*.jpg
+*.jpeg
+
+# Logs
+*.log
+!README.md
+
+# OS specific
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Temporary files
+tmp/
+temp/
+*.tmp

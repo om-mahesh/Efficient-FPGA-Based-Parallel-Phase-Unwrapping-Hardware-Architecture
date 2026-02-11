@@ -1,0 +1,5 @@
+`verilator_config
+lint_off -rule DECLFILENAME
+lint_off -rule EOFNEWLINE
+lint_off -rule UNDRIVEN -file "/mnt/c/Users/omdag/OneDrive/Desktop/laplace/asic_flow/runs/RUN_2026-02-01_06-24-10/tmp/f03cdce7fe524bafa613cf00eb00aaa4.bb.v"
+lint_off -rule UNUSEDSIGNAL -file "/mnt/c/Users/omdag/OneDrive/Desktop/laplace/asic_flow/runs/RUN_2026-02-01_06-24-10/tmp/f03cdce7fe524bafa613cf00eb00aaa4.bb.v"

@@ -1,0 +1,35 @@
+{
+    "DESIGN_NAME": "phase_unwrap_frontend",
+    "VERILOG_FILES": [
+        "src/phase_unwrap_frontend.v",
+        "src/laplacian_unit_improved.v",
+        "src/phase_wrapper.v",
+        "src/dct2d_unit_baseline.v",
+        "src/dct1d.v",
+        "src/fft_core.v",
+        "src/freq_op_unit_baseline.v",
+        "src/idct2d_unit_baseline.v",
+        "src/idct1d_fft_based.v"
+    ],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 10.0,
+    "DESIGN_IS_CORE": 0,
+    "FP_SIZING": "absolute",
+    "DIE_AREA": [
+        0,
+        0,
+        2000,
+        2000
+    ],
+    "FP_CORE_UTIL": 40,
+    "PL_TARGET_DENSITY": 0.45,
+    "PL_BASIC_PLACEMENT": 0,
+    "SYNTH_USE_PG_PINS_DEFINES": "USE_POWER_PINS",
+    "VDD_NETS": [
+        "vccd1"
+    ],
+    "GND_NETS": [
+        "vssd1"
+    ],
+    "IO_PCT": 0.2
+}
